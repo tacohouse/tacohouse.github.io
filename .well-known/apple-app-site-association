@@ -1,0 +1,14 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["3GWU2R4U5J.com.tacohouse.moneyapp"],
+        "components": [
+          { "/": "/plaid" },
+          { "/": "/plaid/" },
+          { "/": "/plaid/*" }
+        ]
+      }
+    ]
+  }
+}
